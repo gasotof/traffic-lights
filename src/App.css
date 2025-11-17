@@ -1,0 +1,91 @@
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: lightgray;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#container {
+  width: 80px;
+  background: #ffffff;
+  padding: 20px 15px;
+  border-radius: 45px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.box {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  opacity: 0.2;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  margin: 5px 0;
+}
+
+.box.active {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+#red {
+  background: linear-gradient(to bottom right, rgb(207, 4, 4), red);
+}
+
+#red.active {
+  box-shadow: 0 0 30px #ff5f56;
+}
+
+#yellow {
+  background: linear-gradient(to bottom right, rgb(214, 214, 1), yellow);
+}
+
+#yellow.active {
+  background: #ffbd2e;
+  box-shadow: 0 0 30px #ffbd2e;
+}
+
+#green {
+  background: linear-gradient(to bottom right, rgb(0, 216, 0), rgb(72, 252, 72));
+}
+
+#green.active {
+  background: #27c93f;
+  box-shadow: 0 0 30px #27c93f;
+}
+
+button:hover {
+  border: 2px solid transparent;
+  color: white;
+  background: linear-gradient(to bottom left, black, #606060);
+}
+
+#butReset {
+  display: none;
+}
+
+.fa {
+  color: yellow;
+  animation: spinner 0.4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes spinner {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
